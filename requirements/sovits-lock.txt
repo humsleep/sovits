@@ -48,7 +48,7 @@ faster-whisper==1.2.1
 fasttext-predict==0.9.2.4
 ffmpeg-python==0.2.0
 ffmpy==1.0.0
-filelock==4.0.7
+filelock==4.3.0
 flatbuffers==25.12.19
 fonttools==4.65.0
 frozendict==2.4.7
