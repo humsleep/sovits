@@ -16,7 +16,7 @@ attrs==26.1.0
 audioread==3.1.0
 av==17.1.0
 budoux==0.9.3
-certifi==2026.7.22
+certifi==2026.10.18
 cffi==2.1.1
 chardet==7.6.0
 charset-normalizer==3.5.2
