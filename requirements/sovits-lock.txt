@@ -119,7 +119,7 @@ oss2==2.19.1
 packaging==26.3
 pandas==2.3.3
 peft==0.17.1
-pillow==10.4.0
+pillow==13.0.0
 platformdirs==4.12.2
 pooch==1.9.0
 proces==0.1.7
